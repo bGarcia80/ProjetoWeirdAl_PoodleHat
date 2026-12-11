@@ -1,45 +1,245 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto Weird Al - Poodle Hat</title>
-    <link rel="icon" href="../../img/cdart.png" type="image/png">
+    <title>Tracklist — Poodle Hat</title>
+    <link rel="shortcut icon" href="../../img/cdart.png" type="image/x-icon">
+    <link rel="stylesheet" href="../../css/style.css">
 </head>
-<style>
-    a{
-        text-decoration: none;
-    }
-</style>
-<body background="../../img/wallpaper.jpg">
-<font face="Monotype Corsiva" color="#FFE8D6" size="5">
+<body>
+    <nav class="top-navbar" aria-label="Navegação Principal">
+        <a href="../../../index.html" class="brand-link">
+            <img src="../../../assets/img/cdart.png" alt="CD Poodle Hat">
+            <span>"Weird Al" Yankovic — Poodle Hat</span>
+        </a>
+        <div class="nav-links">
+            <a href="../../../index.html" class="">Início</a>
+            <a href="../main/sobre.html" class="">Sobre o Álbum</a>
+            <a href="../main/tracklist.html" class="active">Tracklist</a>
+            <a href="../main/artwork.html" class="">Artwork</a>
+        </div>
+    </nav>
+    <main class="container">
+        <div class="subway-badges" aria-hidden="true">
+            <span class="subway-bullet bullet-yellow">P</span>
+            <span class="subway-bullet bullet-green">O</span>
+            <span class="subway-bullet bullet-orange">O</span>
+            <span class="subway-bullet bullet-gray">D</span>
+            <span class="subway-bullet bullet-blue">L</span>
+            <span class="subway-bullet bullet-red">E</span>
+            <span style="width: 10px;"></span>
+            <span class="subway-bullet bullet-orange">H</span>
+            <span class="subway-bullet bullet-red">A</span>
+            <span class="subway-bullet bullet-orange">T</span>
+        </div>
+        <h1 class="site-title">"Weird Al" Yankovic — Poodle Hat</h1>
+        <hr class="divider">
+        <h2 class="page-title">Tracklist Oficial</h2>
 
-    <font size="6">
-        <h1 align="center">PROJETO WEIRD AL - POODLE HAT</h1>
-    </font>
+        <div class="tracklist-controls">
+            <input type="text" id="trackSearch" class="search-box" placeholder="Pesquisar por título ou artista parodiado (ex: Eminem, eBay, Zappa)..." aria-label="Pesquisar música">
+            <div class="filter-buttons" role="group" aria-label="Filtrar por tipo de faixa">
+                <button type="button" class="filter-btn active" data-filter="all">Todas (12)</button>
+                <button type="button" class="filter-btn" data-filter="parody">Paródias (5)</button>
+                <button type="button" class="filter-btn" data-filter="original">Originais &amp; Pastiches (6)</button>
+                <button type="button" class="filter-btn" data-filter="polka">Polka Medley (1)</button>
+            </div>
+        </div>
 
-    <hr size="3" color="#FFE8D6">
+        <ol class="tracklist">
+            <li data-category="parody">
+                <a href="../songs/couch.html">
+                    <span class="track-left">
+                        <span class="track-num">01</span>
+                        <span>
+                            <span class="track-title-main">Couch Potato</span>
+                            <span class="track-sub">Paródia de 'Lose Yourself' (Eminem)</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-parody">Paródia</span>
+                        <span class="track-duration">4:18</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="original">
+                <a href="../songs/hardware.html">
+                    <span class="track-left">
+                        <span class="track-num">02</span>
+                        <span>
+                            <span class="track-title-main">Hardware Store</span>
+                            <span class="track-sub">Composição original ultrarrápida</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-original">Original</span>
+                        <span class="track-duration">3:44</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="parody">
+                <a href="../songs/trash.html">
+                    <span class="track-left">
+                        <span class="track-num">03</span>
+                        <span>
+                            <span class="track-title-main">Trash Day</span>
+                            <span class="track-sub">Paródia de 'Hot in Herre' (Nelly)</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-parody">Paródia</span>
+                        <span class="track-duration">3:12</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="original">
+                <a href="../songs/lepercolony.html">
+                    <span class="track-left">
+                        <span class="track-num">04</span>
+                        <span>
+                            <span class="track-title-main">Party at the Leper Colony</span>
+                            <span class="track-sub">Pastiche de rock & roll clássico / Bo Diddley</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-original">Original</span>
+                        <span class="track-duration">3:38</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="polka">
+                <a href="../songs/whiteboy.html">
+                    <span class="track-left">
+                        <span class="track-num">05</span>
+                        <span>
+                            <span class="track-title-main">Angry White Boy Polka</span>
+                            <span class="track-sub">Medley de rock alternativo e nu-metal dos anos 2000</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-polka">Polka Medley</span>
+                        <span class="track-duration">5:04</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="original">
+                <a href="../songs/wannalove.html">
+                    <span class="track-left">
+                        <span class="track-num">06</span>
+                        <span>
+                            <span class="track-title-main">Wanna B Ur Lovr</span>
+                            <span class="track-sub">Pastiche de Beck ('Midnite Vultures') e Prince</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-original">Original</span>
+                        <span class="track-duration">6:14</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="parody">
+                <a href="../songs/complicated.html">
+                    <span class="track-left">
+                        <span class="track-num">07</span>
+                        <span>
+                            <span class="track-title-main">A Complicated Song</span>
+                            <span class="track-sub">Paródia de 'Complicated' (Avril Lavigne)</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-parody">Paródia</span>
+                        <span class="track-duration">3:40</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="original">
+                <a href="../songs/why.html">
+                    <span class="track-left">
+                        <span class="track-num">08</span>
+                        <span>
+                            <span class="track-title-main">Why Does This Always Happen to Me?</span>
+                            <span class="track-sub">Pastiche de Ben Folds (com Ben Folds ao piano)</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-original">Original</span>
+                        <span class="track-duration">4:52</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="parody">
+                <a href="../songs/superhero.html">
+                    <span class="track-left">
+                        <span class="track-num">09</span>
+                        <span>
+                            <span class="track-title-main">Ode to a Superhero</span>
+                            <span class="track-sub">Paródia de 'Piano Man' (Billy Joel) sobre Homem-Aranha</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-parody">Paródia</span>
+                        <span class="track-duration">4:53</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="original">
+                <a href="../songs/bob.html">
+                    <span class="track-left">
+                        <span class="track-num">10</span>
+                        <span>
+                            <span class="track-title-main">Bob</span>
+                            <span class="track-sub">Pastiche de Bob Dylan composto apenas por palíndromos</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-original">Original</span>
+                        <span class="track-duration">2:29</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="parody">
+                <a href="../songs/ebay.html">
+                    <span class="track-left">
+                        <span class="track-num">11</span>
+                        <span>
+                            <span class="track-title-main">eBay</span>
+                            <span class="track-sub">Paródia de 'I Want It That Way' (Backstreet Boys)</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-parody">Paródia</span>
+                        <span class="track-duration">3:36</span>
+                    </span>
+                </a>
+            </li>
+            <li data-category="original">
+                <a href="../songs/genius.html">
+                    <span class="track-left">
+                        <span class="track-num">12</span>
+                        <span>
+                            <span class="track-title-main">Genius in France</span>
+                            <span class="track-sub">Homenagem épica a Frank Zappa (com Dweezil Zappa)</span>
+                        </span>
+                    </span>
+                    <span class="track-right">
+                        <span class="badge badge-original">Original</span>
+                        <span class="track-duration">8:58</span>
+                    </span>
+                </a>
+            </li>
+        </ol>
+        <p id="emptySearch" class="empty-search">Nenhuma faixa encontrada para a pesquisa atual.</p>
 
-    <h1 align="center">Tracklist do álbum</h1>
-    <ol type="1">
-    <li><a href="../songs/couch.html"><font color="#FFE8D6"><u>Couch Potato - 4m18s</u></font></a></li>
-    <li><a href="../songs/hardware.html"><font color="#FFE8D6"><u>Hardware Store - 3m43s</u></font></a></li>
-    <li><a href="../songs/trash.html"><font color="#FFE8D6"><u>Trash Day - 3m11s</u></font></a></li>
-    <li><a href="../songs/lepercolony.html"><font color="#FFE8D6"><u>Party at the Leper Colony - 3m38s</u></font></a></li>
-    <li><a href="../songs/whiteboy.html"><font color="#FFE8D6"><u>Angry White Boy Polka - 5m03s</u></font></a></li>
-    <li><a href="../songs/wannalove.html"><font color="#FFE8D6"><u>Wanna B Ur Lovr - 6m14s</u></font></a></li>
-    <li><a href="../songs/complicated.html"><font color="#FFE8D6"><u>A Complicated Song - 3m39s</u></font></a></li>
-    <li><a href="../songs/why.html"><font color="#FFE8D6"><u>Why Does This Always Happen to Me? - 4m52s</u></font></a></li>
-    <li><a href="../songs/superhero.html"><font color="#FFE8D6"><u>Ode to a Superhero - 4m52s</u></font></a></li>
-    <li><a href="../songs/bob.html"><font color="#FFE8D6"><u>Bob - 2m29s</u></font></a></li>
-    <li><a href="../songs/ebay.html"><font color="#FFE8D6"><u>eBay - 3m36s</u></font></a></li>
-    <li><a href="../songs/genius.html"><font color="#FFE8D6"><u>Genius in France - 8m56s</u></font></a></li>
-    </ol>
-
-    <hr size="3" color="#FFE8D6">
-
-    <h3 align="justify"><a href="../../../index.html"><font color="#FFE8D6"><u>Voltar para a página inicial</u></font></a></h3>
-    
-</font>
+        <div class="song-pagination" style="justify-content: center; margin-top: 28px;">
+            <a href="../../../index.html" class="page-nav-btn">← Voltar ao Início</a>
+            <a href="../songs/couch.html" class="page-nav-btn">Começar pela Faixa 01 →</a>
+        </div>
+        <footer class="site-footer">
+            <p>Projeto Fã-Site • Álbum <strong>Poodle Hat</strong> (2003) — "Weird Al" Yankovic</p>
+            <p>Design inspirado na identidade visual clássica do metrô de Nova Iorque.</p>
+        </footer>
+    </main>
+    <script src="../../js/script.js"></script>
 </body>
 </html>

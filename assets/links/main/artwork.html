@@ -1,57 +1,75 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto Weird Al - Poodle Hat</title>
-    <link rel="icon" href="../../img/cdart.png" type="image/png">
+    <title>Artwork — Poodle Hat</title>
+    <link rel="shortcut icon" href="../../img/cdart.png" type="image/x-icon">
+    <link rel="stylesheet" href="../../css/style.css">
 </head>
-<style>
-    a{
-        text-decoration: none;
-    }
-</style>
-<body background="../../img/wallpaper.jpg">
-<font face="Monotype Corsiva" color="#FFE8D6" size="5">
+<body>
+    <nav class="top-navbar" aria-label="Navegação Principal">
+        <a href="../../../index.html" class="brand-link">
+            <img src="../../../assets/img/cdart.png" alt="CD Poodle Hat">
+            <span>"Weird Al" Yankovic — Poodle Hat</span>
+        </a>
+        <div class="nav-links">
+            <a href="../../../index.html" class="">Início</a>
+            <a href="../main/sobre.html" class="">Sobre o Álbum</a>
+            <a href="../main/tracklist.html" class="">Tracklist</a>
+            <a href="../main/artwork.html" class="active">Artwork</a>
+        </div>
+    </nav>
+    <main class="container">
+        <div class="subway-badges" aria-hidden="true">
+            <span class="subway-bullet bullet-yellow">P</span>
+            <span class="subway-bullet bullet-green">O</span>
+            <span class="subway-bullet bullet-orange">O</span>
+            <span class="subway-bullet bullet-gray">D</span>
+            <span class="subway-bullet bullet-blue">L</span>
+            <span class="subway-bullet bullet-red">E</span>
+            <span style="width: 10px;"></span>
+            <span class="subway-bullet bullet-orange">H</span>
+            <span class="subway-bullet bullet-red">A</span>
+            <span class="subway-bullet bullet-orange">T</span>
+        </div>
+        <h1 class="site-title">"Weird Al" Yankovic — Poodle Hat</h1>
+        <hr class="divider">
+        <h2 class="page-title">Galeria de Artwork</h2>
+        <p class="caption">Clique em qualquer imagem abaixo para ampliá-la em ecrã inteiro.</p>
 
-    <font size="6">
-        <h1 align="center">PROJETO WEIRD AL - POODLE HAT</h1>
-    </font>
+        <div class="artwork-grid">
+            <div class="artwork-card">
+                <h3 class="subtitle">Capa Frontal (Cover)</h3>
+                <img src="../../img/cover.jpg" alt="Capa frontal do álbum Poodle Hat" title="Capa Frontal — Poodle Hat (2003)">
+                <p class="caption">Fotografia no metrô de Nova Iorque com o poodle Bella na cabeça de Al.</p>
+            </div>
+            <div class="artwork-card">
+                <h3 class="subtitle">Contracapa (Back Cover)</h3>
+                <img src="../../img/backcover.jpg" alt="Contracapa do álbum Poodle Hat" title="Contracapa — Tracklist oficial no vagão">
+                <p class="caption">Lista oficial das 12 faixas e selo Enhanced CD.</p>
+            </div>
+            <div class="artwork-card">
+                <h3 class="subtitle">Arte do Disco (CD Art)</h3>
+                <img src="../../img/cdart.png" alt="Arte impressa no CD Poodle Hat" title="Arte do Disco Compacto (CD Art)">
+                <p class="caption">Expressão clássica de Al alinhada ao centro do disco.</p>
+            </div>
+            <div class="artwork-card">
+                <h3 class="subtitle">Estojo Acrílico (Jewel Case)</h3>
+                <img src="../../img/cd.png" alt="Estojo acrílico do CD Poodle Hat" title="Estojo Completo (Jewel Case 3D)">
+                <p class="caption">Apresentação física completa da edição original de 2003.</p>
+            </div>
+        </div>
 
-    <hr size="3" color="#FFE8D6">
-
-    <h1 align="center">Artwork do álbum</h1>
-
-    <p align="center">
-        <img src="../../img/cover.jpg" width="500" title="Capa do Álbum Poodle Hat">
-        <h3 align="center">Capa do álbum "Poodle Hat", de 2003</h3>
-    </p>
-
-    <hr size="3" color="#FFE8D6">
-
-    <p align="center">
-        <img src="../../img/backcover.jpg" width="500" title="Contracapa do Álbum Poodle Hat">
-        <h3 align="center">Contracapa do álbum "Poodle Hat", de 2003</h3>
-    </p>
-
-    <hr size="3" color="#FFE8D6">
-
-    <p align="center">
-        <img src="../../img/cdart.png" width="500" title="Arte do CD do álbum Poodle Hat">
-        <h3 align="center">Arte do CD do álbum "Poodle Hat", de 2003</h3>
-    </p>
-
-    <hr size="3" color="#FFE8D6">
-
-    <p align="center">
-        <img src="../../img/cd.png" width="500" title="CD do álbum Poodle Hat">
-        <h3 align="center">Representação 3D do CD do álbum "Poodle Hat", de 2003</h3>
-    </p>
-
-   <hr size="3" color="#FFE8D6">
-
-    <h3 align="justify"><a href="../../../index.html"><font color="#FFE8D6"><u>Voltar para a página inicial</u></font></a></h3>
-
-</font>
+        <div class="song-pagination" style="justify-content: center; margin-top: 24px;">
+            <a href="../../../index.html" class="page-nav-btn">← Voltar ao Início</a>
+            <a href="tracklist.html" class="page-nav-btn">Ver Tracklist →</a>
+        </div>
+        <footer class="site-footer">
+            <p>Projeto Fã-Site • Álbum <strong>Poodle Hat</strong> (2003) — "Weird Al" Yankovic</p>
+            <p>Design inspirado na identidade visual clássica do metrô de Nova Iorque.</p>
+        </footer>
+    </main>
+    <script src="../../js/script.js"></script>
 </body>
 </html>

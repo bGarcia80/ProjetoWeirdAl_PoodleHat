@@ -1,90 +1,32 @@
-## **🎩 Projeto Weird Al — Poodle Hat**
-### Um projeto dedicado ao álbum *Poodle Hat*, de "Weird Al" Yankovic.
+# Projeto "Weird Al" Yankovic — Poodle Hat (v2)
 
--------------------------------------------------------------------------------------------------------------------------
+Site temático dedicado ao 11.º álbum de estúdio de **"Weird Al" Yankovic**, *Poodle Hat* (2003), construído com **HTML5 semântico**, **CSS3 responsivo** e **JavaScript puro (Vanilla JS)**.
 
-Este projeto consiste em uma página dedicada ao álbum *Poodle Hat*, reunindo informações, curiosidades, tracklist e diferentes materiais relacionados ao décimo primeiro álbum de estúdio de "Weird Al" Yankovic, lançado originalmente em 20 de maio de 2003.
+## Estrutura de Pastas
 
-A página foi finalizada, contando com uma estrutura organizada para apresentar informações sobre o álbum e seus conteúdos relacionados.
+```text
+ProjetoWeirdAl_PoodleHat/
+├── index.html                   # Página inicial com destaque do álbum e navegação rápida
+├── README.md                    # Documentação do projeto
+└── assets/
+    ├── audios/                  # Ficheiros MP3 das 12 faixas (01 a 12)
+    ├── css/
+    │   └── style.css            # Folha de estilos unificada (tema NYC Subway / Poodle Hat)
+    ├── img/                     # Capas, contracapa, disco e ilustrações das 12 faixas
+    ├── js/
+    │   └── script.js            # Interatividade (pesquisa, filtros, lightbox, letras e topo)
+    └── links/
+        ├── main/
+        │   ├── artwork.html     # Galeria de arte em grelha com zoom interativo
+        │   ├── sobre.html       # História, contexto e ficha técnica do álbum
+        │   └── tracklist.html   # Lista interativa das 12 faixas com pesquisa e filtros
+        └── songs/               # Páginas individuais das 12 músicas com letra e player
+```
 
---------------------------------------------------------------------------------------------------------------------------
+## Melhorias Implementadas
 
-🌐 **Acesse o projeto**
-
-Você pode acessar a página finalizada através do link:
-
-https://bgarcia80.github.io/ProjetoWeirdAl_PoodleHat/
-
----------------------------------------------------------------------------------------------------------------------------
-
-📀 **Sobre o projeto**
-
-A proposta foi desenvolver uma página especial sobre *Poodle Hat*, explorando diferentes aspectos do álbum, incluindo:
-
-- Informações sobre o álbum;
-- História e curiosidades;
-- Tracklist completa;
-- Informações sobre as músicas;
-- Capas e artworks;
-- Outros conteúdos relacionados ao álbum.
-
-O projeto foi desenvolvido com o objetivo de reunir essas informações em um único lugar, utilizando uma estrutura simples e organizada para facilitar a navegação e a consulta dos conteúdos.
-
---------------------------------------------------------------------------------------------------------------
-
-✅ **Projeto finalizado**
-
-O desenvolvimento da página foi concluído, e o projeto está disponível para acesso através do GitHub Pages.
-
-A versão publicada representa o resultado final do desenvolvimento, reunindo os conteúdos e elementos implementados ao longo do projeto.
-
-Embora o projeto esteja finalizado, melhorias, correções ou atualizações futuras poderão ser realizadas caso necessário.
-
----------------------------------------------------------------------------------------------------------------
-
-⚠️ **Recomendação de visualização**
-
-**ATENÇÃO: o uso em computadores é recomendado.**
-
-Para uma melhor experiência e visualização dos elementos da página, recomenda-se acessar o projeto em um computador utilizando o Google Chrome.
-
----------------------------------------------------------------------------------------------------------------
-
-🛠️ **Tecnologias utilizadas**
-
-- **HTML:** estrutura e organização do conteúdo;
-- **Git:** controle de versão;
-- **GitHub:** hospedagem e gerenciamento do código-fonte;
-- **GitHub Pages:** publicação e disponibilização da página na internet.
-
---------------------------------------------------------------------------------------------------------------
-
-👨‍💻 **Créditos**
-
-**Bruno Garcia**
-
-Responsável pelo desenvolvimento, organização, design e manutenção do projeto.
-
-🌐 **Projeto:**
-https://bgarcia80.github.io/ProjetoWeirdAl_PoodleHat/
-
-🐙 **GitHub:**
-https://github.com/bgarcia80
-
----------------------------------------------------------------------------------------------------------------
-
-📚 **Referências e materiais**
-
-O projeto utiliza informações, imagens e materiais relacionados a "Weird Al" Yankovic e ao álbum *Poodle Hat*.
-
-Este projeto é não oficial e foi desenvolvido como um projeto independente de fã.
-
----------------------------------------------------------------------------------------------------------------
-
-⚖️ **Aviso**
-
-"Weird Al" Yankovic, *Poodle Hat* e seus respectivos elementos relacionados são propriedades de seus respectivos detentores de direitos.
-
-Este projeto não possui vínculo oficial com "Weird Al" Yankovic, sua equipe ou suas gravadoras.
-
-O projeto foi desenvolvido de forma independente, com finalidade educacional, experimental e de portfólio, sem intenção de representar oficialmente o artista ou comercializar seu conteúdo.
+- **Arquitetura Modular (HTML + CSS + JS):** Eliminação completa de estilos inline e atributos obsoletos (`bgcolor`, `<font>`, `<center>`), centralizando o visual em `assets/css/style.css` e o comportamento em `assets/js/script.js`.
+- **Identidade Visual Temática:** Barra de navegação superior fixa (*sticky*), emblemas inspirados nas linhas do metrô de Nova Iorque (`P-O-O-D-L-E H-A-T`), cartões translúcidos com `backdrop-filter` e tipografia de alto contraste.
+- **Tracklist Interativa:** Pesquisa em tempo real por título ou artista original, filtros por categoria (*Paródias*, *Originais & Pastiches*, *Polka Medley*), etiquetas de estilo e duração de cada faixa.
+- **Leitor de Letras Avançado:** Controlos para aumentar/diminuir o tamanho da fonte (`A+` / `A-`), recolher/expandir letras longas, copiar a letra para a área de transferência e navegar diretamente entre **Faixa Anterior** e **Próxima Faixa**.
+- **Galeria com Lightbox:** Ampliação em ecrã inteiro ao clicar na capa do álbum, artes do CD ou ilustrações de qualquer música.

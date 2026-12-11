@@ -1,54 +1,70 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto Weird Al - Poodle Hat</title>
-    <link rel="icon" href="../../img/cdart.png" type="image/png">
+    <title>02. Hardware Store — Poodle Hat</title>
+    <link rel="shortcut icon" href="../../img/cdart.png" type="image/x-icon">
+    <link rel="stylesheet" href="../../css/style.css">
 </head>
-<style>
-    a{
-        text-decoration: none;
-    }
-</style>
-<body background="../../img/wallpaper.jpg">
-<font face="Monotype Corsiva" color="#FFE8D6" size="5">
+<body>
+    <nav class="top-navbar" aria-label="Navegação Principal">
+        <a href="../../../index.html" class="brand-link">
+            <img src="../../../assets/img/cdart.png" alt="CD Poodle Hat">
+            <span>"Weird Al" Yankovic — Poodle Hat</span>
+        </a>
+        <div class="nav-links">
+            <a href="../../../index.html" class="">Início</a>
+            <a href="../main/sobre.html" class="">Sobre o Álbum</a>
+            <a href="../main/tracklist.html" class="active">Tracklist</a>
+            <a href="../main/artwork.html" class="">Artwork</a>
+        </div>
+    </nav>
+    <main class="container">
+        <div class="subway-badges" aria-hidden="true">
+            <span class="subway-bullet bullet-yellow">P</span>
+            <span class="subway-bullet bullet-green">O</span>
+            <span class="subway-bullet bullet-orange">O</span>
+            <span class="subway-bullet bullet-gray">D</span>
+            <span class="subway-bullet bullet-blue">L</span>
+            <span class="subway-bullet bullet-red">E</span>
+            <span style="width: 10px;"></span>
+            <span class="subway-bullet bullet-orange">H</span>
+            <span class="subway-bullet bullet-red">A</span>
+            <span class="subway-bullet bullet-orange">T</span>
+        </div>
+        <h1 class="site-title">"Weird Al" Yankovic — Poodle Hat</h1>
+        <hr class="divider">
 
-    <font size="6">
-        <h1 align="center">PROJETO WEIRD AL - POODLE HAT</h1>
-    </font>
+        <h2 class="page-title">02. Hardware Store</h2>
+        <div class="track-meta">
+            <span class="badge badge-original">Original</span>
+            <span class="badge">Composição original ultrarrápida</span>
+            <span class="badge">Duração: 3:44</span>
+        </div>
 
-    <hr size="3" color="#FFE8D6">
+        <div class="media-wrapper">
+            <img src="../../img/hardware.png" alt="Ilustração da faixa Hardware Store" title="Hardware Store — Clique para ampliar">
+            <p class="caption">Clique na ilustração para ampliar.</p>
+        </div>
 
-    <h1 align="center">Faixa 2 - Hardware Store</h1>
+        <div class="audio-wrapper">
+            <audio controls preload="metadata">
+                <source src="../../audios/02 - Hardware Store.mp3" type="audio/mpeg">
+                Seu navegador não suporta o elemento de áudio.
+            </audio>
+            <p class="audio-notice">Adicione o ficheiro <code>02 - Hardware Store.mp3</code> na pasta <code>assets/audios/</code> para reproduzir a faixa localmente.</p>
+        </div>
 
-    <p align="center">
-        <img src="../../img/hardware.png" title="Imagem para a música Hardware Store" width="500">
-    </p>
+        <div class="lyrics-header">
+            <h3 class="section-title">Letra</h3>
+            <button type="button" id="fontDecrease" class="btn-action" title="Diminuir fonte">A-</button>
+            <button type="button" id="fontIncrease" class="btn-action" title="Aumentar fonte">A+</button>
+            <button type="button" id="toggleLyrics" class="btn-action">Recolher letra</button>
+            <button type="button" id="copyLyrics" class="btn-action">Copiar letra</button>
+        </div>
 
-    <h3 align="center">Ouça a faixa abaixo:</h3>
-
-    <p align="center">
-        <audio controls controlsList="nodownload">
-            <source src="../../audios/02-hardware.mp3" type="audio/mp3" />
-        </audio>
-    </p>
-
-    <hr size="3" color="#FFE8D6">
-
-    <h1 align="center">Informações sobre a faixa:</h1>
-
-    <p align="justify">“Hardware Store” é a primeira música original de Poodle Hat, álbum lançado por “Weird Al” Yankovic em 2003. A canção descreve a inauguração de uma nova loja de ferragens no bairro e apresenta uma lista extremamente detalhada de produtos que podem ser encontrados no estabelecimento. O destaque está na velocidade com que Al enumera dezenas de ferramentas, materiais e outros artigos, transformando uma simples visita a uma loja em uma sequência musical frenética e bem-humorada.</p>
-    <p align="justify">A música começou como uma paródia de estilo, originalmente planejada para imitar o som da banda Presidents of the United States of America, com uma abordagem próxima do grunge. Durante o processo de gravação, porém, a composição evoluiu e se transformou em uma música original com características de speed metal. A ideia também pode ter recebido influência de “Life Is a Rock (But the Radio Rolled Me)”, da banda Reunion, conhecida por sua letra cantada em ritmo acelerado. Em uma entrevista à revista GQ, Yankovic preferiu não revelar qual artista havia inspirado a ideia inicial, brincando que essa informação acabaria aparecendo como curiosidade na própria Wikipédia.</p>
-    <p align="justify">A lista de produtos apresentada na música contém 61 itens, incluindo marcas conhecidas de pilhas, como Duracell e Energizer. A introdução também chama a atenção pelo ritmo dos sons de ferramentas, que podem ter sido inspirados pela música “Money”, do Pink Floyd. Outro detalhe recorrente no repertório de Al aparece na frase sobre o vigésimo sétimo cliente ganhar gratuitamente um martelo de bola, uma referência ao número 27, que surge em outras músicas do artista.</p>
-    <p align="justify">Apesar de ser uma das faixas mais memoráveis de Poodle Hat, “Hardware Store” apresenta um desafio considerável para apresentações ao vivo. O próprio Yankovic afirmou que não pretendia cantá-la em concertos, principalmente devido à velocidade e à dificuldade de executar a letra sem perder o ritmo. Com sua mistura de humor cotidiano, instrumentos acelerados e uma lista quase interminável de mercadorias, a música transforma uma loja de ferragens comum em uma experiência musical caótica e divertida.</p>
-
-    <hr size="3" color="#FFE8D6">
-
-    <h1 align="center">Letra da música:</h1>
-
-    <pre>
-    <font face="Monotype Corsiva" color="#FFE8D6" size="5">
+        <pre class="lyrics-box"><font face="Monotype Corsiva" color="#FFE8D6" size="5">
     Nothin' ever (ever) happens in this town
     Feelin' low down (down), not a lot to do around here
     I thought that I would go right out of my mind
@@ -133,13 +149,19 @@
     Goin' to the (hard) ware I'm goin', really goin' to the
     Goin' (hard) I'm goin' to the (hard) oh yes I'm goin' to the
     Hardware store
-    </font>
-    </pre>
+    </font></pre>
 
-    <hr size="3" color="#FFE8D6">
-
-    <h3 align="justify"><a href="../main/tracklist.html"><font color="#FFE8D6"><u>Voltar para a tracklist</u></font></a></h3>
-
-</font>
+        <hr class="divider">
+        <div class="song-pagination">
+            <a href="couch.html" class="page-nav-btn">← 01. Couch Potato</a>
+            <a href="../main/tracklist.html" class="page-nav-btn">Voltar à Tracklist</a>
+            <a href="trash.html" class="page-nav-btn">03. Trash Day →</a>
+        </div>
+        <footer class="site-footer">
+            <p>Projeto Fã-Site • Álbum <strong>Poodle Hat</strong> (2003) — "Weird Al" Yankovic</p>
+            <p>Design inspirado na identidade visual clássica do metrô de Nova Iorque.</p>
+        </footer>
+    </main>
+    <script src="../../js/script.js"></script>
 </body>
 </html>

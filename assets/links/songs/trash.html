@@ -1,53 +1,70 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto Weird Al - Poodle Hat</title>
-    <link rel="icon" href="../../img/cdart.png" type="image/png">
+    <title>03. Trash Day — Poodle Hat</title>
+    <link rel="shortcut icon" href="../../img/cdart.png" type="image/x-icon">
+    <link rel="stylesheet" href="../../css/style.css">
 </head>
-<style>
-    a{
-        text-decoration: none;
-    }
-</style>
-<body background="../../img/wallpaper.jpg">
-<font face="Monotype Corsiva" color="#FFE8D6" size="5">
+<body>
+    <nav class="top-navbar" aria-label="Navegação Principal">
+        <a href="../../../index.html" class="brand-link">
+            <img src="../../../assets/img/cdart.png" alt="CD Poodle Hat">
+            <span>"Weird Al" Yankovic — Poodle Hat</span>
+        </a>
+        <div class="nav-links">
+            <a href="../../../index.html" class="">Início</a>
+            <a href="../main/sobre.html" class="">Sobre o Álbum</a>
+            <a href="../main/tracklist.html" class="active">Tracklist</a>
+            <a href="../main/artwork.html" class="">Artwork</a>
+        </div>
+    </nav>
+    <main class="container">
+        <div class="subway-badges" aria-hidden="true">
+            <span class="subway-bullet bullet-yellow">P</span>
+            <span class="subway-bullet bullet-green">O</span>
+            <span class="subway-bullet bullet-orange">O</span>
+            <span class="subway-bullet bullet-gray">D</span>
+            <span class="subway-bullet bullet-blue">L</span>
+            <span class="subway-bullet bullet-red">E</span>
+            <span style="width: 10px;"></span>
+            <span class="subway-bullet bullet-orange">H</span>
+            <span class="subway-bullet bullet-red">A</span>
+            <span class="subway-bullet bullet-orange">T</span>
+        </div>
+        <h1 class="site-title">"Weird Al" Yankovic — Poodle Hat</h1>
+        <hr class="divider">
 
-    <font size="6">
-        <h1 align="center">PROJETO WEIRD AL - POODLE HAT</h1>
-    </font>
+        <h2 class="page-title">03. Trash Day</h2>
+        <div class="track-meta">
+            <span class="badge badge-parody">Paródia</span>
+            <span class="badge">Paródia de 'Hot in Herre' (Nelly)</span>
+            <span class="badge">Duração: 3:12</span>
+        </div>
 
-    <hr size="3" color="#FFE8D6">
+        <div class="media-wrapper">
+            <img src="../../img/trash.png" alt="Ilustração da faixa Trash Day" title="Trash Day — Clique para ampliar">
+            <p class="caption">Clique na ilustração para ampliar.</p>
+        </div>
 
-    <h1 align="center">Faixa 3 - Trash Day</h1>
+        <div class="audio-wrapper">
+            <audio controls preload="metadata">
+                <source src="../../audios/03 - Trash Day.mp3" type="audio/mpeg">
+                Seu navegador não suporta o elemento de áudio.
+            </audio>
+            <p class="audio-notice">Adicione o ficheiro <code>03 - Trash Day.mp3</code> na pasta <code>assets/audios/</code> para reproduzir a faixa localmente.</p>
+        </div>
 
-    <p align="center">
-        <img src="../../img/trash.png" title="Imagem para a música Trash Day" width="500">
-    </p>
+        <div class="lyrics-header">
+            <h3 class="section-title">Letra</h3>
+            <button type="button" id="fontDecrease" class="btn-action" title="Diminuir fonte">A-</button>
+            <button type="button" id="fontIncrease" class="btn-action" title="Aumentar fonte">A+</button>
+            <button type="button" id="toggleLyrics" class="btn-action">Recolher letra</button>
+            <button type="button" id="copyLyrics" class="btn-action">Copiar letra</button>
+        </div>
 
-    <h3 align="center">Ouça a faixa abaixo:</h3>
-
-    <p align="center">
-        <audio controls controlsList="nodownload">
-            <source src="../../audios/03-trash.mp3" type="audio/mp3" />
-            Seu navegador não suporta a tag de áudio.
-        </audio>
-    </p>
-
-    <hr size="3" color="#FFE8D6">
-
-    <h1 align="center">Informações sobre a faixa:</h1>
-
-    <p align="justify">“Trash Day” é a segunda paródia do álbum Poodle Hat, lançado por “Weird Al” Yankovic em 2003. A música é uma paródia de “Hot in Herre”, sucesso do rapper Nelly, e transforma o tema da canção original em uma situação cotidiana bastante desagradável: a sujeira acumulada dentro de casa.</p>
-    <p align="justify">Na letra, o narrador descreve o estado caótico e imundo de sua residência enquanto reclama do dia da coleta de lixo. Em vez de tratar a ocasião como uma tarefa doméstica simples, ele apresenta o momento de colocar os sacos de lixo para fora como um verdadeiro incômodo, destacando a sujeira e a bagunça que dominam sua vida. Com seu humor exagerado e escatológico, “Trash Day” transforma uma atividade comum em uma paródia sobre desorganização, falta de higiene e os pequenos transtornos do cotidiano.</p>
-
-    <hr size="3" color="#FFE8D6">
-
-    <h1 align="center">Letra da música:</h1>
-
-    <pre>
-    <font face="Monotype Corsiva" color="#FFE8D6" size="5">
+        <pre class="lyrics-box"><font face="Monotype Corsiva" color="#FFE8D6" size="5">
     It's rotten (rotten, rotten, rotten) 
     So rotten here (here, here, here) 
     So rotten (rotten, rotten, rotten) (uh) 
@@ -145,13 +162,19 @@
     Make me wanna throw up 
     It makes me wanna (puke noise 2x) (aw, eww), just makes me wanna (puke noise 2x) [hock] [spit]
     Oh
-    </font>
-    </pre>
+    </font></pre>
 
-    <hr size="3" color="#FFE8D6">
-
-    <h3 align="justify"><a href="../main/tracklist.html"><font color="#FFE8D6"><u>Voltar para a tracklist</u></font></a></h3>
-
-</font>
+        <hr class="divider">
+        <div class="song-pagination">
+            <a href="hardware.html" class="page-nav-btn">← 02. Hardware Store</a>
+            <a href="../main/tracklist.html" class="page-nav-btn">Voltar à Tracklist</a>
+            <a href="lepercolony.html" class="page-nav-btn">04. Party at the Leper Colony →</a>
+        </div>
+        <footer class="site-footer">
+            <p>Projeto Fã-Site • Álbum <strong>Poodle Hat</strong> (2003) — "Weird Al" Yankovic</p>
+            <p>Design inspirado na identidade visual clássica do metrô de Nova Iorque.</p>
+        </footer>
+    </main>
+    <script src="../../js/script.js"></script>
 </body>
 </html>
